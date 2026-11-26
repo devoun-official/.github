@@ -15,6 +15,7 @@ in the USA, Saudi Arabia and the UAE.
 - 👤 Founder: [Atta Ur Rehman](https://www.attarehman.com/) ([GitHub](https://github.com/AttaUrRehman24) ·
   [LinkedIn](https://www.linkedin.com/in/atta-ur-rehman-software-engineer/))
 - ⭐ Reviews: [Clutch](https://clutch.co/profile/devoun)
+- 🧰 Open source: [nextjs-vps-starter](https://github.com/devoun-official/nextjs-vps-starter): self-host Next.js on any VPS with Docker, automatic HTTPS, a free page cache and deploy on push
 
 Weekly retainer you can cancel any week, or a fixed price per milestone. A week that moves nothing,
 or a milestone you don't accept, is refunded.
